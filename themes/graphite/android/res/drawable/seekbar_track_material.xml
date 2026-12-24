@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background" android:gravity="center_vertical|fill_horizontal">
+        <shape android:shape="rectangle" android:tint="?android:attr/colorControlNormal">
+            <corners android:radius="0dp" />
+            <size android:height="12dp" />
+            <solid android:color="#4dffffff" />
+        </shape>
+    </item>
+    <item android:id="@android:id/secondaryProgress" android:gravity="center_vertical|fill_horizontal">
+        <scale android:scaleWidth="100%">
+        <shape android:shape="rectangle" android:tint="?android:attr/colorControlActivated">
+            <corners android:radius="0dp" />
+            <size android:height="12dp" />
+            <solid android:color="#4dffffff" />
+        </shape>
+        </scale>
+    </item>
+    <item android:id="@android:id/progress" android:gravity="center_vertical|fill_horizontal">
+        <scale android:scaleWidth="100%">
+        <shape android:shape="rectangle" android:tint="?android:attr/colorControlActivated">
+            <corners android:radius="0dp" />
+            <size android:height="12dp" />
+            <solid android:color="#ffffffff" />
+        </shape>
+        </scale>
+    </item>
+</layer-list>

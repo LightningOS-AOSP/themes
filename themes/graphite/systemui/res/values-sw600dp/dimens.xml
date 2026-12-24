@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="common_tile_default_active_tile_corner_radius">0dp</dimen>
+    <dimen name="common_tile_default_inactive_tile_corner_radius">0dp</dimen>
+    <dimen name="common_tile_default_active_icon_corner_radius">0dp</dimen>
+    <dimen name="common_tile_default_inactive_icon_corner_radius">0dp</dimen>
+</resources>
