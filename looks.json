@@ -1,0 +1,80 @@
+[
+    {
+        "id": "deep-water",
+        "name": "Deep Water",
+        "summary": "Teal shapes under a night sea",
+        "colors": [
+            "#06283d",
+            "#2aa7a0"
+        ],
+        "items": [
+            "lagoon",
+            "harbor-tide"
+        ]
+    },
+    {
+        "id": "forest-floor",
+        "name": "Forest Floor",
+        "summary": "Soft pebbles and moss",
+        "colors": [
+            "#314a25",
+            "#8aa368"
+        ],
+        "items": [
+            "fern",
+            "moss-garden"
+        ]
+    },
+    {
+        "id": "full-bloom",
+        "name": "Full Bloom",
+        "summary": "Round, purple and loud",
+        "colors": [
+            "#5e2857",
+            "#d96fa3"
+        ],
+        "items": [
+            "orchid",
+            "orchid-bloom"
+        ]
+    },
+    {
+        "id": "cut-stone",
+        "name": "Cut Stone",
+        "summary": "Hard corners, quiet color",
+        "colors": [
+            "#1c1b24",
+            "#62607a"
+        ],
+        "items": [
+            "graphite",
+            "graphite-facets"
+        ]
+    },
+    {
+        "id": "golden-hour",
+        "name": "Golden Hour",
+        "summary": "Warm lines and a low sun",
+        "colors": [
+            "#7d4015",
+            "#e9a23b"
+        ],
+        "items": [
+            "marigold",
+            "marigold-dusk"
+        ]
+    },
+    {
+        "id": "night-current",
+        "name": "Night Current",
+        "summary": "Violet light on black",
+        "colors": [
+            "#12062a",
+            "#7d2ce0"
+        ],
+        "items": [
+            "ultraviolet",
+            "ultraviolet-flow"
+        ]
+    }
+]
