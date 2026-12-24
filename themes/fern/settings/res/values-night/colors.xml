@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <color name="lt_bg">#161813</color>
+    <color name="lt_surface">#22241c</color>
+    <color name="lt_container">#2c3024</color>
+    <color name="lt_container_high">#373b2f</color>
+    <color name="lt_on_surface">#e6ecde</color>
+    <color name="lt_on_surface_variant">#a7b09b</color>
+    <color name="lt_outline">#a7b09b</color>
+    <color name="lt_thunder_accent">#bfd48c</color>
+    <color name="lt_thunder_on_accent">#2f3800</color>
+    <color name="lt_ui_outline">#00000000</color>
+</resources>

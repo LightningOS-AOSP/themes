@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<inset xmlns:android="http://schemas.android.com/apk/res/android" android:inset="16dp">
+    <shape android:shape="rectangle">
+        <corners android:topLeftRadius="36dp" android:topRightRadius="14.4dp" android:bottomRightRadius="36dp" android:bottomLeftRadius="14.4dp" />
+        <solid android:color="@android:color/system_surface_container_high_dark" />
+    </shape>
+</inset>

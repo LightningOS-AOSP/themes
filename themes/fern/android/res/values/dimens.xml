@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="config_dialogCornerRadius">36dp</dimen>
+    <dimen name="config_bottomDialogCornerRadius">36dp</dimen>
+    <dimen name="config_buttonCornerRadius">16dp</dimen>
+    <dimen name="config_progressBarCornerRadius">6dp</dimen>
+    <dimen name="progress_bar_height_material">12dp</dimen>
+</resources>

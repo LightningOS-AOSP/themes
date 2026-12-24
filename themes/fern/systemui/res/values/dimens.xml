@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="common_tile_default_active_tile_corner_radius">30dp</dimen>
+    <dimen name="common_tile_default_inactive_tile_corner_radius">30dp</dimen>
+    <dimen name="common_tile_default_active_icon_corner_radius">16dp</dimen>
+    <dimen name="common_tile_default_inactive_icon_corner_radius">30dp</dimen>
+    <dimen name="notification_corner_radius">30dp</dimen>
+    <dimen name="notification_corner_radius_small">12dp</dimen>
+    <dimen name="notification_scrim_corner_radius">36dp</dimen>
+    <dimen name="qs_corner_radius">36dp</dimen>
+    <dimen name="global_actions_corner_radius">36dp</dimen>
+    <dimen name="overlay_button_corner_radius">16dp</dimen>
+    <dimen name="volume_dialog_background_corner_radius">30dp</dimen>
+    <dimen name="volume_dialog_background_square_corner_radius">12dp</dimen>
+    <dimen name="volume_dialog_floating_slider_background_corner_radius">20dp</dimen>
+    <dimen name="volume_dialog_ringer_selected_button_background_radius">16dp</dimen>
+    <dimen name="lightning_slider_track_height">28dp</dimen>
+    <dimen name="lightning_slider_track_corner">12dp</dimen>
+    <dimen name="lightning_slider_thumb_width">22dp</dimen>
+    <dimen name="lightning_slider_thumb_height">44dp</dimen>
+    <dimen name="lightning_volume_track_size">28dp</dimen>
+    <dimen name="lightning_ui_outline_width">0dp</dimen>
+    <item name="lightning_ui_corner_skew" format="float" type="dimen">0.4</item>
+    <dimen name="lightning_slider_track_gap">0dp</dimen>
+    <dimen name="lightning_slider_track_inside_corner">0dp</dimen>
+</resources>
