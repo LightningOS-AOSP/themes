@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2026 LightningOS
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <dimen name="lt_group_radius_outer">11.7dp</dimen>
+    <dimen name="lt_group_radius_inner">0dp</dimen>
+    <dimen name="lt_row_gap">0dp</dimen>
+    <dimen name="lt_ui_outline_width">0dp</dimen>
+    <item name="lt_ui_corner_scale" format="float" type="dimen">0.417</item>
+    <item name="lt_ui_corner_skew" format="float" type="dimen">1</item>
+    <dimen name="settingslib_preference_corner_radius">8.3dp</dimen>
+    <dimen name="settingslib_expressive_radius_small">3.3dp</dimen>
+    <dimen name="settingslib_expressive_radius_medium">5dp</dimen>
+    <dimen name="settingslib_expressive_radius_large1">6.7dp</dimen>
+    <dimen name="settingslib_expressive_radius_large2">8.3dp</dimen>
+    <dimen name="settingslib_expressive_radius_large3">10dp</dimen>
+    <dimen name="settingslib_expressive_radius_extralarge1">11.7dp</dimen>
+    <dimen name="settingslib_expressive_radius_extralarge2">13.3dp</dimen>
+    <dimen name="settingslib_expressive_radius_extralarge3">17.5dp</dimen>
+    <string name="lt_headline_font_family" translatable="false">serif</string>
+</resources>
