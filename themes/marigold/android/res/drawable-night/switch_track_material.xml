@@ -6,22 +6,20 @@
 <selector xmlns:android="http://schemas.android.com/apk/res/android">
     <item android:state_checked="true">
         <layer-list>
-            <item android:gravity="center_vertical|fill_horizontal" android:start="4dp" android:end="4dp">
+            <item android:height="14dp" android:gravity="center_vertical|fill_horizontal" android:start="4dp" android:end="4dp">
                 <shape android:shape="rectangle">
-                    <corners android:radius="4dp" />
+                    <corners android:radius="7dp" />
                     <solid android:color="#80eab986" />
-                    <size android:height="3.5dp" />
                 </shape>
             </item>
         </layer-list>
     </item>
     <item>
         <layer-list>
-            <item android:gravity="center_vertical|fill_horizontal" android:start="4dp" android:end="4dp">
+            <item android:height="14dp" android:gravity="center_vertical|fill_horizontal" android:start="4dp" android:end="4dp">
                 <shape android:shape="rectangle">
-                    <corners android:radius="4dp" />
+                    <corners android:radius="7dp" />
                     <solid android:color="#493c37" />
-                    <size android:height="3.5dp" />
                 </shape>
             </item>
         </layer-list>
